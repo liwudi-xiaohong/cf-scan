@@ -1,4 +1,4 @@
-# round 2026-12-11 13:27 CST strict residential candidates 126
+# round 2026-12-11 16:41 CST strict residential candidates 126
 1.65.136.225:443#HK
 113.28.254.2:443#HK
 116.48.104.136:443#HK
