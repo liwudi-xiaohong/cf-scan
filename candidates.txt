@@ -1,4 +1,4 @@
-# HK expand ports test 2026-12-11 36 strict IPs x 6 ports minus 124.244.55.157:443 = 215
+# HK expand ports test 2026-12-11 rerun branch workflow fix 215 candidates
 1.65.136.225:443#HK
 1.65.136.225:8443#HK
 1.65.136.225:2053#HK

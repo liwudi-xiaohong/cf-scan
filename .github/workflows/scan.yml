@@ -18,7 +18,7 @@ jobs:
           git add results.json
           git commit -m "scan results" || echo "no changes"
           for i in 1 2 3 4 5; do
-            git pull --rebase -X theirs origin main || { git rebase --abort; exit 1; }
+            git pull --rebase -X theirs origin "$GITHUB_REF_NAME" || { git rebase --abort; exit 1; }
             if git push; then break; fi
             sleep 5
           done
