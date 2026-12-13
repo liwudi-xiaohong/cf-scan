@@ -6,7 +6,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 8011,
+  "total_ms": 8012,
   "error": "TimeoutError: timed out"
  },
  {
@@ -16,8 +16,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 926,
-  "tls_ms": 449,
+  "total_ms": 927,
+  "tls_ms": 446,
   "colo": "HKG"
  },
  {
@@ -27,8 +27,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 922,
-  "tls_ms": 443,
+  "total_ms": 799,
+  "tls_ms": 384,
   "colo": "HKG"
  },
  {
@@ -38,7 +38,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 8011,
+  "total_ms": 8008,
   "error": "TimeoutError: timed out"
  },
  {
@@ -48,8 +48,8 @@
   "remark": "HK",
   "ok": false,
   "code": 200,
-  "total_ms": 845,
-  "tls_ms": 428,
+  "total_ms": 719,
+  "tls_ms": 364,
   "colo": ""
  },
  {
@@ -59,7 +59,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 8011,
+  "total_ms": 8012,
   "error": "TimeoutError: timed out"
  },
  {
@@ -69,7 +69,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 8010,
+  "total_ms": 8012,
   "error": "TimeoutError: timed out"
  },
  {
@@ -79,7 +79,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 8009,
+  "total_ms": 8012,
   "error": "TimeoutError: timed out"
  },
  {
@@ -89,8 +89,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 1146,
-  "tls_ms": 544,
+  "total_ms": 1634,
+  "tls_ms": 1066,
   "colo": "HKG"
  },
  {
@@ -100,8 +100,8 @@
   "remark": "HK",
   "ok": true,
   "code": 200,
-  "total_ms": 921,
-  "tls_ms": 429,
+  "total_ms": 808,
+  "tls_ms": 377,
   "colo": "HKG"
  },
  {
@@ -111,8 +111,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 888,
-  "tls_ms": 425,
+  "total_ms": 787,
+  "tls_ms": 376,
   "colo": "HKG"
  },
  {
@@ -122,8 +122,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 884,
-  "tls_ms": 426,
+  "total_ms": 776,
+  "tls_ms": 371,
   "colo": "HKG"
  },
  {
@@ -133,8 +133,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 885,
-  "tls_ms": 425,
+  "total_ms": 769,
+  "tls_ms": 365,
   "colo": "HKG"
  },
  {
@@ -164,8 +164,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 899,
-  "tls_ms": 427,
+  "total_ms": 778,
+  "tls_ms": 370,
   "colo": "HKG"
  },
  {
@@ -175,8 +175,8 @@
   "remark": "HK",
   "ok": false,
   "code": 200,
-  "total_ms": 839,
-  "tls_ms": 426,
+  "total_ms": 733,
+  "tls_ms": 373,
   "colo": ""
  },
  {
@@ -186,7 +186,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 203,
+  "total_ms": 178,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -196,8 +196,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 933,
-  "tls_ms": 462,
+  "total_ms": 791,
+  "tls_ms": 404,
   "colo": "HKG"
  },
  {
@@ -207,7 +207,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 203,
+  "total_ms": 179,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -217,8 +217,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 898,
-  "tls_ms": 432,
+  "total_ms": 780,
+  "tls_ms": 368,
   "colo": "HKG"
  },
  {
@@ -228,7 +228,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 8006,
+  "total_ms": 8008,
   "error": "TimeoutError: timed out"
  },
  {
@@ -238,7 +238,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 8006,
+  "total_ms": 8002,
   "error": "TimeoutError: timed out"
  },
  {
@@ -248,7 +248,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 8007,
+  "total_ms": 8002,
   "error": "TimeoutError: timed out"
  },
  {
@@ -258,8 +258,8 @@
   "remark": "HK",
   "ok": true,
   "code": 200,
-  "total_ms": 956,
-  "tls_ms": 462,
+  "total_ms": 859,
+  "tls_ms": 409,
   "colo": "HKG"
  },
  {
@@ -269,8 +269,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 868,
-  "tls_ms": 434,
+  "total_ms": 749,
+  "tls_ms": 373,
   "colo": "HKG"
  },
  {
@@ -280,8 +280,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 910,
-  "tls_ms": 441,
+  "total_ms": 791,
+  "tls_ms": 381,
   "colo": "HKG"
  },
  {
@@ -291,7 +291,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 439,
+  "total_ms": 376,
   "error": "SSLError: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)"
  },
  {
@@ -301,8 +301,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 856,
-  "tls_ms": 429,
+  "total_ms": 740,
+  "tls_ms": 371,
   "colo": "HKG"
  },
  {
@@ -312,7 +312,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 8008,
+  "total_ms": 8007,
   "error": "TimeoutError: timed out"
  },
  {
@@ -322,8 +322,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 884,
-  "tls_ms": 426,
+  "total_ms": 795,
+  "tls_ms": 374,
   "colo": "HKG"
  },
  {
@@ -333,7 +333,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 8005,
+  "total_ms": 8009,
   "error": "TimeoutError: timed out"
  },
  {
@@ -343,7 +343,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 8005,
+  "total_ms": 8000,
   "error": "TimeoutError: timed out"
  },
  {
@@ -352,9 +352,10 @@
   "port": 443,
   "remark": "HK",
   "ok": false,
-  "code": 0,
-  "total_ms": 8005,
-  "error": "TimeoutError: timed out"
+  "code": 200,
+  "total_ms": 710,
+  "tls_ms": 357,
+  "colo": ""
  },
  {
   "line": "61.92.228.193:443#HK",
@@ -363,8 +364,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 884,
-  "tls_ms": 428,
+  "total_ms": 792,
+  "tls_ms": 379,
   "colo": "HKG"
  },
  {
@@ -374,8 +375,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 896,
-  "tls_ms": 434,
+  "total_ms": 788,
+  "tls_ms": 378,
   "colo": "HKG"
  },
  {
@@ -395,7 +396,7 @@
   "remark": "JP",
   "ok": false,
   "code": 0,
-  "total_ms": 307,
+  "total_ms": 258,
   "error": "SSLError: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)"
  },
  {
@@ -405,7 +406,7 @@
   "remark": "JP",
   "ok": false,
   "code": 0,
-  "total_ms": 181,
+  "total_ms": 158,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -435,8 +436,8 @@
   "remark": "JP",
   "ok": false,
   "code": 403,
-  "total_ms": 672,
-  "tls_ms": 312,
+  "total_ms": 567,
+  "tls_ms": 262,
   "colo": "NRT"
  },
  {
@@ -446,8 +447,8 @@
   "remark": "JP",
   "ok": true,
   "code": 200,
-  "total_ms": 719,
-  "tls_ms": 333,
+  "total_ms": 592,
+  "tls_ms": 280,
   "colo": "NRT"
  },
  {
@@ -467,8 +468,8 @@
   "remark": "JP",
   "ok": true,
   "code": 200,
-  "total_ms": 891,
-  "tls_ms": 356,
+  "total_ms": 786,
+  "tls_ms": 299,
   "colo": "KIX"
  },
  {
@@ -478,7 +479,7 @@
   "remark": "JP",
   "ok": false,
   "code": 0,
-  "total_ms": 8008,
+  "total_ms": 8001,
   "error": "TimeoutError: timed out"
  },
  {
@@ -488,8 +489,8 @@
   "remark": "JP",
   "ok": false,
   "code": 403,
-  "total_ms": 735,
-  "tls_ms": 348,
+  "total_ms": 640,
+  "tls_ms": 306,
   "colo": "NRT"
  },
  {
@@ -499,8 +500,8 @@
   "remark": "US",
   "ok": false,
   "code": 400,
-  "total_ms": 571,
-  "tls_ms": 350,
+  "total_ms": 393,
+  "tls_ms": 196,
   "colo": ""
  },
  {
@@ -510,9 +511,9 @@
   "remark": "US",
   "ok": true,
   "code": 200,
-  "total_ms": 293,
-  "tls_ms": 125,
-  "colo": "ATL"
+  "total_ms": 438,
+  "tls_ms": 192,
+  "colo": "IAD"
  },
  {
   "line": "174.160.123.231:443#US",
@@ -521,8 +522,8 @@
   "remark": "US",
   "ok": false,
   "code": 403,
-  "total_ms": 354,
-  "tls_ms": 184,
+  "total_ms": 319,
+  "tls_ms": 173,
   "colo": "SJC"
  },
  {
@@ -532,8 +533,8 @@
   "remark": "US",
   "ok": false,
   "code": 403,
-  "total_ms": 445,
-  "tls_ms": 208,
+  "total_ms": 360,
+  "tls_ms": 170,
   "colo": "SEA"
  },
  {
@@ -543,7 +544,7 @@
   "remark": "US",
   "ok": false,
   "code": 0,
-  "total_ms": 8008,
+  "total_ms": 8007,
   "error": "TimeoutError: timed out"
  },
  {
@@ -553,7 +554,7 @@
   "remark": "US",
   "ok": false,
   "code": 0,
-  "total_ms": 8001,
+  "total_ms": 8008,
   "error": "TimeoutError: timed out"
  },
  {
@@ -563,8 +564,8 @@
   "remark": "US",
   "ok": false,
   "code": 403,
-  "total_ms": 422,
-  "tls_ms": 231,
+  "total_ms": 359,
+  "tls_ms": 199,
   "colo": "SEA"
  },
  {
@@ -574,7 +575,7 @@
   "remark": "US",
   "ok": false,
   "code": 0,
-  "total_ms": 8007,
+  "total_ms": 8008,
   "error": "TimeoutError: timed out"
  },
  {
@@ -594,7 +595,7 @@
   "remark": "US",
   "ok": false,
   "code": 0,
-  "total_ms": 8005,
+  "total_ms": 8008,
   "error": "TimeoutError: timed out"
  },
  {
@@ -604,7 +605,7 @@
   "remark": "US",
   "ok": false,
   "code": 0,
-  "total_ms": 60,
+  "total_ms": 35,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -614,8 +615,8 @@
   "remark": "US",
   "ok": true,
   "code": 200,
-  "total_ms": 300,
-  "tls_ms": 114,
+  "total_ms": 396,
+  "tls_ms": 163,
   "colo": "BOS"
  },
  {
@@ -624,9 +625,9 @@
   "port": 443,
   "remark": "US",
   "ok": false,
-  "code": 403,
-  "total_ms": 117,
-  "tls_ms": 49,
+  "code": 421,
+  "total_ms": 235,
+  "tls_ms": 150,
   "colo": "PIT"
  },
  {
@@ -635,9 +636,9 @@
   "port": 443,
   "remark": "US",
   "ok": false,
-  "code": 403,
-  "total_ms": 77,
-  "tls_ms": 50,
+  "code": 421,
+  "total_ms": 200,
+  "tls_ms": 141,
   "colo": "PIT"
  },
  {
@@ -646,9 +647,9 @@
   "port": 443,
   "remark": "US",
   "ok": false,
-  "code": 403,
-  "total_ms": 78,
-  "tls_ms": 50,
+  "code": 421,
+  "total_ms": 198,
+  "tls_ms": 141,
   "colo": "PIT"
  },
  {
@@ -658,7 +659,7 @@
   "remark": "US",
   "ok": false,
   "code": 0,
-  "total_ms": 8005,
+  "total_ms": 8008,
   "error": "TimeoutError: timed out"
  },
  {
@@ -678,8 +679,8 @@
   "remark": "US",
   "ok": false,
   "code": 403,
-  "total_ms": 400,
-  "tls_ms": 203,
+  "total_ms": 316,
+  "tls_ms": 161,
   "colo": "SEA"
  },
  {
@@ -719,8 +720,8 @@
   "remark": "US",
   "ok": true,
   "code": 200,
-  "total_ms": 372,
-  "tls_ms": 129,
+  "total_ms": 415,
+  "tls_ms": 169,
   "colo": "ORD"
  },
  {
@@ -730,7 +731,7 @@
   "remark": "US",
   "ok": false,
   "code": 0,
-  "total_ms": 8008,
+  "total_ms": 8004,
   "error": "TimeoutError: timed out"
  },
  {
@@ -740,8 +741,8 @@
   "remark": "US",
   "ok": false,
   "code": 200,
-  "total_ms": 366,
-  "tls_ms": 185,
+  "total_ms": 394,
+  "tls_ms": 195,
   "colo": ""
  },
  {
@@ -761,8 +762,8 @@
   "remark": "US",
   "ok": false,
   "code": 403,
-  "total_ms": 189,
-  "tls_ms": 78,
+  "total_ms": 308,
+  "tls_ms": 173,
   "colo": "IAD"
  },
  {
@@ -772,8 +773,8 @@
   "remark": "US",
   "ok": true,
   "code": 200,
-  "total_ms": 340,
-  "tls_ms": 134,
+  "total_ms": 481,
+  "tls_ms": 162,
   "colo": "ORD"
  },
  {
@@ -803,8 +804,8 @@
   "remark": "US",
   "ok": false,
   "code": 403,
-  "total_ms": 438,
-  "tls_ms": 211,
+  "total_ms": 369,
+  "tls_ms": 190,
   "colo": "SEA"
  },
  {
@@ -814,8 +815,8 @@
   "remark": "US",
   "ok": false,
   "code": 403,
-  "total_ms": 422,
-  "tls_ms": 242,
+  "total_ms": 324,
+  "tls_ms": 189,
   "colo": "SJC"
  },
  {
@@ -825,8 +826,8 @@
   "remark": "US",
   "ok": true,
   "code": 200,
-  "total_ms": 245,
-  "tls_ms": 95,
+  "total_ms": 320,
+  "tls_ms": 162,
   "colo": "IAD"
  },
  {
@@ -836,7 +837,7 @@
   "remark": "US",
   "ok": false,
   "code": 0,
-  "total_ms": 8008,
+  "total_ms": 8005,
   "error": "TimeoutError: timed out"
  },
  {
@@ -856,7 +857,7 @@
   "remark": "US",
   "ok": false,
   "code": 0,
-  "total_ms": 8008,
+  "total_ms": 8004,
   "error": "TimeoutError: timed out"
  },
  {
@@ -876,7 +877,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 8008,
+  "total_ms": 8007,
   "error": "TimeoutError: timed out"
  },
  {
@@ -886,7 +887,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 176,
+  "total_ms": 153,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -896,7 +897,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 183,
+  "total_ms": 153,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -906,7 +907,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 174,
+  "total_ms": 149,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -926,7 +927,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 180,
+  "total_ms": 151,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -936,7 +937,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 177,
+  "total_ms": 153,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -946,7 +947,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 174,
+  "total_ms": 154,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -966,7 +967,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 174,
+  "total_ms": 153,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -976,7 +977,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 8008,
+  "total_ms": 8001,
   "error": "TimeoutError: timed out"
  },
  {
@@ -986,7 +987,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 182,
+  "total_ms": 156,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -996,7 +997,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 175,
+  "total_ms": 148,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1006,8 +1007,8 @@
   "remark": "KR",
   "ok": true,
   "code": 200,
-  "total_ms": 878,
-  "tls_ms": 380,
+  "total_ms": 686,
+  "tls_ms": 317,
   "colo": "ICN"
  },
  {
@@ -1017,7 +1018,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 183,
+  "total_ms": 148,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1047,7 +1048,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 183,
+  "total_ms": 149,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1057,7 +1058,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 176,
+  "total_ms": 149,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1067,7 +1068,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 180,
+  "total_ms": 147,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1077,7 +1078,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 174,
+  "total_ms": 154,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1087,7 +1088,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 8008,
+  "total_ms": 8005,
   "error": "TimeoutError: timed out"
  },
  {
@@ -1097,7 +1098,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 173,
+  "total_ms": 147,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1107,7 +1108,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 173,
+  "total_ms": 150,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1117,7 +1118,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 8005,
+  "total_ms": 8008,
   "error": "TimeoutError: timed out"
  },
  {
@@ -1127,7 +1128,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 183,
+  "total_ms": 151,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1137,7 +1138,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 176,
+  "total_ms": 151,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1147,7 +1148,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 175,
+  "total_ms": 148,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1157,8 +1158,8 @@
   "remark": "KR",
   "ok": false,
   "code": 403,
-  "total_ms": 755,
-  "tls_ms": 353,
+  "total_ms": 664,
+  "tls_ms": 305,
   "colo": "ICN"
  },
  {
@@ -1168,7 +1169,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 174,
+  "total_ms": 150,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1178,7 +1179,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 8008,
+  "total_ms": 8005,
   "error": "TimeoutError: timed out"
  },
  {
@@ -1188,7 +1189,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 174,
+  "total_ms": 156,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1198,7 +1199,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 174,
+  "total_ms": 148,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1218,7 +1219,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 174,
+  "total_ms": 153,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1228,7 +1229,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 176,
+  "total_ms": 148,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1238,7 +1239,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 181,
+  "total_ms": 148,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1258,7 +1259,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 8008,
+  "total_ms": 8001,
   "error": "TimeoutError: timed out"
  },
  {
@@ -1278,7 +1279,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 181,
+  "total_ms": 147,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1288,8 +1289,8 @@
   "remark": "KR",
   "ok": true,
   "code": 200,
-  "total_ms": 963,
-  "tls_ms": 391,
+  "total_ms": 731,
+  "tls_ms": 343,
   "colo": "ICN"
  },
  {
@@ -1299,8 +1300,8 @@
   "remark": "PH",
   "ok": true,
   "code": 200,
-  "total_ms": 2506,
-  "tls_ms": 1910,
+  "total_ms": 1092,
+  "tls_ms": 508,
   "colo": "MNL"
  },
  {
@@ -1320,8 +1321,8 @@
   "remark": "SG",
   "ok": false,
   "code": 403,
-  "total_ms": 964,
-  "tls_ms": 462,
+  "total_ms": 840,
+  "tls_ms": 404,
   "colo": "SIN"
  },
  {
@@ -1331,2036 +1332,8 @@
   "remark": "SG",
   "ok": true,
   "code": 200,
-  "total_ms": 1107,
-  "tls_ms": 486,
+  "total_ms": 909,
+  "tls_ms": 445,
   "colo": "SIN"
- },
- {
-  "line": "1.160.192.47:8443#TW",
-  "ip": "1.160.192.47",
-  "port": 8443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "1.160.226.42:443#TW",
-  "ip": "1.160.226.42",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "1.161.49.174:443#TW",
-  "ip": "1.161.49.174",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "1.161.49.79:443#TW",
-  "ip": "1.161.49.79",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "1.161.52.90:443#TW",
-  "ip": "1.161.52.90",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8001,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "1.161.54.172:443#TW",
-  "ip": "1.161.54.172",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "1.161.55.75:443#TW",
-  "ip": "1.161.55.75",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "1.161.63.158:443#TW",
-  "ip": "1.161.63.158",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "1.162.156.238:443#TW",
-  "ip": "1.162.156.238",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "1.162.181.6:443#TW",
-  "ip": "1.162.181.6",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "1.162.187.226:443#TW",
-  "ip": "1.162.187.226",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8002,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "1.165.64.165:443#TW",
-  "ip": "1.165.64.165",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8005,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "1.168.160.72:443#TW",
-  "ip": "1.168.160.72",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "1.168.161.33:443#TW",
-  "ip": "1.168.161.33",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8009,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "1.168.165.237:8443#TW",
-  "ip": "1.168.165.237",
-  "port": 8443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "1.168.169.25:443#TW",
-  "ip": "1.168.169.25",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "1.170.232.199:443#TW",
-  "ip": "1.170.232.199",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8003,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "1.170.246.76:8443#TW",
-  "ip": "1.170.246.76",
-  "port": 8443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8003,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "1.34.52.164:443#TW",
-  "ip": "1.34.52.164",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 822,
-  "tls_ms": 389,
-  "colo": "TPE"
- },
- {
-  "line": "1.34.73.82:443#TW",
-  "ip": "1.34.73.82",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 195,
-  "error": "ConnectionRefusedError: [Errno 111] Connection refused"
- },
- {
-  "line": "111.240.10.208:443#TW",
-  "ip": "111.240.10.208",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "111.240.14.250:443#TW",
-  "ip": "111.240.14.250",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "111.240.2.36:443#TW",
-  "ip": "111.240.2.36",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "111.241.108.189:443#TW",
-  "ip": "111.241.108.189",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "111.241.70.162:443#TW",
-  "ip": "111.241.70.162",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8003,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "111.241.74.27:443#TW",
-  "ip": "111.241.74.27",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8007,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "111.243.74.175:443#TW",
-  "ip": "111.243.74.175",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "111.246.3.116:443#TW",
-  "ip": "111.246.3.116",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 191,
-  "error": "ConnectionRefusedError: [Errno 111] Connection refused"
- },
- {
-  "line": "111.246.53.209:443#TW",
-  "ip": "111.246.53.209",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "111.246.56.105:8443#TW",
-  "ip": "111.246.56.105",
-  "port": 8443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "111.246.59.178:443#TW",
-  "ip": "111.246.59.178",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "111.250.110.247:443#TW",
-  "ip": "111.250.110.247",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "111.250.116.62:443#TW",
-  "ip": "111.250.116.62",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "111.250.120.158:443#TW",
-  "ip": "111.250.120.158",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "111.250.38.2:443#TW",
-  "ip": "111.250.38.2",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "111.250.41.17:443#TW",
-  "ip": "111.250.41.17",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8007,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "111.252.176.146:443#TW",
-  "ip": "111.252.176.146",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 193,
-  "error": "ConnectionRefusedError: [Errno 111] Connection refused"
- },
- {
-  "line": "111.252.182.175:443#TW",
-  "ip": "111.252.182.175",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "111.253.200.107:8443#TW",
-  "ip": "111.253.200.107",
-  "port": 8443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 192,
-  "error": "ConnectionRefusedError: [Errno 111] Connection refused"
- },
- {
-  "line": "111.253.210.131:443#TW",
-  "ip": "111.253.210.131",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "111.254.243.245:443#TW",
-  "ip": "111.254.243.245",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "114.26.107.92:8443#TW",
-  "ip": "114.26.107.92",
-  "port": 8443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "114.26.130.27:443#TW",
-  "ip": "114.26.130.27",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8003,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "114.26.131.98:443#TW",
-  "ip": "114.26.131.98",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "114.26.133.179:443#TW",
-  "ip": "114.26.133.179",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8003,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "114.26.137.158:443#TW",
-  "ip": "114.26.137.158",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8004,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "114.26.143.181:443#TW",
-  "ip": "114.26.143.181",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "114.26.144.185:443#TW",
-  "ip": "114.26.144.185",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "114.32.141.174:443#TW",
-  "ip": "114.32.141.174",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 835,
-  "tls_ms": 396,
-  "colo": "TPE"
- },
- {
-  "line": "114.32.141.22:8443#TW",
-  "ip": "114.32.141.22",
-  "port": 8443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 189,
-  "error": "ConnectionRefusedError: [Errno 111] Connection refused"
- },
- {
-  "line": "114.32.237.229:8443#TW",
-  "ip": "114.32.237.229",
-  "port": 8443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 850,
-  "tls_ms": 409,
-  "colo": "TPE"
- },
- {
-  "line": "114.32.43.94:443#TW",
-  "ip": "114.32.43.94",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "114.32.9.249:443#TW",
-  "ip": "114.32.9.249",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 381,
-  "error": "SSLError: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)"
- },
- {
-  "line": "114.33.52.140:443#TW",
-  "ip": "114.33.52.140",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 856,
-  "tls_ms": 406,
-  "colo": "TPE"
- },
- {
-  "line": "114.34.145.183:443#TW",
-  "ip": "114.34.145.183",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 774,
-  "tls_ms": 383,
-  "colo": "TPE"
- },
- {
-  "line": "114.34.210.159:443#TW",
-  "ip": "114.34.210.159",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "114.35.245.52:443#TW",
-  "ip": "114.35.245.52",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8009,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "114.36.201.140:443#TW",
-  "ip": "114.36.201.140",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "114.36.207.4:443#TW",
-  "ip": "114.36.207.4",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8004,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "114.37.192.209:443#TW",
-  "ip": "114.37.192.209",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8003,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "114.37.209.229:443#TW",
-  "ip": "114.37.209.229",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "114.41.212.80:443#TW",
-  "ip": "114.41.212.80",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "114.41.30.4:443#TW",
-  "ip": "114.41.30.4",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "114.42.63.250:443#TW",
-  "ip": "114.42.63.250",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "114.43.11.220:443#TW",
-  "ip": "114.43.11.220",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8004,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "114.43.170.189:443#TW",
-  "ip": "114.43.170.189",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "114.43.172.235:443#TW",
-  "ip": "114.43.172.235",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "114.43.173.164:443#TW",
-  "ip": "114.43.173.164",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "114.43.28.47:443#TW",
-  "ip": "114.43.28.47",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "114.43.31.10:443#TW",
-  "ip": "114.43.31.10",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "114.43.51.20:443#TW",
-  "ip": "114.43.51.20",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "114.43.57.63:443#TW",
-  "ip": "114.43.57.63",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8007,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "118.161.128.191:443#TW",
-  "ip": "118.161.128.191",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "118.161.135.136:443#TW",
-  "ip": "118.161.135.136",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "118.161.139.3:443#TW",
-  "ip": "118.161.139.3",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "118.163.202.61:443#TW",
-  "ip": "118.163.202.61",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 843,
-  "tls_ms": 399,
-  "colo": "TPE"
- },
- {
-  "line": "118.165.31.186:8443#TW",
-  "ip": "118.165.31.186",
-  "port": 8443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "118.166.246.230:443#TW",
-  "ip": "118.166.246.230",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8007,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "118.167.14.21:8443#TW",
-  "ip": "118.167.14.21",
-  "port": 8443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 201,
-  "error": "ConnectionRefusedError: [Errno 111] Connection refused"
- },
- {
-  "line": "118.167.6.184:443#TW",
-  "ip": "118.167.6.184",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "118.169.10.179:443#TW",
-  "ip": "118.169.10.179",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8007,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "122.116.201.9:8443#TW",
-  "ip": "122.116.201.9",
-  "port": 8443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 190,
-  "error": "ConnectionRefusedError: [Errno 111] Connection refused"
- },
- {
-  "line": "122.117.232.81:443#TW",
-  "ip": "122.117.232.81",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 857,
-  "tls_ms": 404,
-  "colo": "TPE"
- },
- {
-  "line": "125.224.53.92:443#TW",
-  "ip": "125.224.53.92",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "125.224.58.57:443#TW",
-  "ip": "125.224.58.57",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "125.224.62.122:8443#TW",
-  "ip": "125.224.62.122",
-  "port": 8443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 244,
-  "error": "ConnectionRefusedError: [Errno 111] Connection refused"
- },
- {
-  "line": "125.227.219.100:443#TW",
-  "ip": "125.227.219.100",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "125.227.219.101:443#TW",
-  "ip": "125.227.219.101",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8006,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "125.227.219.97:443#TW",
-  "ip": "125.227.219.97",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8005,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "125.227.7.17:443#TW",
-  "ip": "125.227.7.17",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 901,
-  "tls_ms": 410,
-  "colo": "TPE"
- },
- {
-  "line": "125.227.82.68:443#TW",
-  "ip": "125.227.82.68",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 836,
-  "tls_ms": 398,
-  "colo": "TPE"
- },
- {
-  "line": "125.227.82.71:443#TW",
-  "ip": "125.227.82.71",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 854,
-  "tls_ms": 402,
-  "colo": "TPE"
- },
- {
-  "line": "125.227.82.72:443#TW",
-  "ip": "125.227.82.72",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 816,
-  "tls_ms": 384,
-  "colo": "TPE"
- },
- {
-  "line": "125.228.42.119:8443#TW",
-  "ip": "125.228.42.119",
-  "port": 8443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8198,
-  "error": "TimeoutError: _ssl.c:994: The handshake operation timed out"
- },
- {
-  "line": "125.229.181.4:8443#TW",
-  "ip": "125.229.181.4",
-  "port": 8443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 826,
-  "tls_ms": 397,
-  "colo": "TPE"
- },
- {
-  "line": "125.229.205.26:443#TW",
-  "ip": "125.229.205.26",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "125.230.64.133:443#TW",
-  "ip": "125.230.64.133",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 388,
-  "error": "SSLError: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)"
- },
- {
-  "line": "125.230.77.250:443#TW",
-  "ip": "125.230.77.250",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8003,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "125.231.3.48:443#TW",
-  "ip": "125.231.3.48",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "202.148.220.230:443#TW",
-  "ip": "202.148.220.230",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "202.148.220.62:443#TW",
-  "ip": "202.148.220.62",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 400,
-  "total_ms": 990,
-  "tls_ms": 530,
-  "colo": ""
- },
- {
-  "line": "202.148.221.133:443#TW",
-  "ip": "202.148.221.133",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "202.153.4.200:443#TW",
-  "ip": "202.153.4.200",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "202.153.4.207:443#TW",
-  "ip": "202.153.4.207",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 808,
-  "tls_ms": 410,
-  "colo": "HKG"
- },
- {
-  "line": "202.153.5.196:443#TW",
-  "ip": "202.153.5.196",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 966,
-  "tls_ms": 466,
-  "colo": "HKG"
- },
- {
-  "line": "202.153.5.197:443#TW",
-  "ip": "202.153.5.197",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 951,
-  "tls_ms": 459,
-  "colo": "HKG"
- },
- {
-  "line": "202.153.5.207:443#TW",
-  "ip": "202.153.5.207",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 205,
-  "error": "ConnectionRefusedError: [Errno 111] Connection refused"
- },
- {
-  "line": "203.69.11.218:443#TW",
-  "ip": "203.69.11.218",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 5067,
-  "tls_ms": 4664,
-  "colo": "TPE"
- },
- {
-  "line": "203.69.11.79:443#TW",
-  "ip": "203.69.11.79",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8007,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "203.69.11.80:443#TW",
-  "ip": "203.69.11.80",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "203.69.11.81:443#TW",
-  "ip": "203.69.11.81",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8003,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "203.69.23.30:443#TW",
-  "ip": "203.69.23.30",
-  "port": 443,
-  "remark": "TW",
-  "ok": true,
-  "code": 200,
-  "total_ms": 912,
-  "tls_ms": 395,
-  "colo": "TPE"
- },
- {
-  "line": "210.65.117.37:8443#TW",
-  "ip": "210.65.117.37",
-  "port": 8443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 815,
-  "tls_ms": 389,
-  "colo": "TPE"
- },
- {
-  "line": "211.23.142.81:443#TW",
-  "ip": "211.23.142.81",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 828,
-  "tls_ms": 397,
-  "colo": "TPE"
- },
- {
-  "line": "211.23.142.84:443#TW",
-  "ip": "211.23.142.84",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 301,
-  "total_ms": 808,
-  "tls_ms": 406,
-  "colo": ""
- },
- {
-  "line": "211.23.209.207:443#TW",
-  "ip": "211.23.209.207",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 189,
-  "error": "ConnectionRefusedError: [Errno 111] Connection refused"
- },
- {
-  "line": "211.72.147.91:443#TW",
-  "ip": "211.72.147.91",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "211.72.147.92:443#TW",
-  "ip": "211.72.147.92",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 196,
-  "error": "ConnectionRefusedError: [Errno 111] Connection refused"
- },
- {
-  "line": "211.75.137.84:443#TW",
-  "ip": "211.75.137.84",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 820,
-  "tls_ms": 391,
-  "colo": "TPE"
- },
- {
-  "line": "211.75.197.33:443#TW",
-  "ip": "211.75.197.33",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "211.75.210.32:443#TW",
-  "ip": "211.75.210.32",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8001,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "211.75.210.33:443#TW",
-  "ip": "211.75.210.33",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "211.75.210.34:443#TW",
-  "ip": "211.75.210.34",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "211.76.187.133:443#TW",
-  "ip": "211.76.187.133",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 213,
-  "error": "ConnectionRefusedError: [Errno 111] Connection refused"
- },
- {
-  "line": "211.76.187.53:443#TW",
-  "ip": "211.76.187.53",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 207,
-  "error": "ConnectionRefusedError: [Errno 111] Connection refused"
- },
- {
-  "line": "220.128.121.253:443#TW",
-  "ip": "220.128.121.253",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 874,
-  "tls_ms": 417,
-  "colo": "TPE"
- },
- {
-  "line": "220.129.17.91:443#TW",
-  "ip": "220.129.17.91",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "220.130.58.26:443#TW",
-  "ip": "220.130.58.26",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 841,
-  "tls_ms": 409,
-  "colo": "TPE"
- },
- {
-  "line": "220.133.40.206:443#TW",
-  "ip": "220.133.40.206",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 833,
-  "tls_ms": 402,
-  "colo": "TPE"
- },
- {
-  "line": "220.133.40.57:443#TW",
-  "ip": "220.133.40.57",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "220.133.63.24:443#TW",
-  "ip": "220.133.63.24",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 932,
-  "tls_ms": 466,
-  "colo": "KHH"
- },
- {
-  "line": "220.134.130.207:443#TW",
-  "ip": "220.134.130.207",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 5528,
-  "tls_ms": 407,
-  "colo": "TPE"
- },
- {
-  "line": "220.135.105.32:443#TW",
-  "ip": "220.135.105.32",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 197,
-  "error": "ConnectionRefusedError: [Errno 111] Connection refused"
- },
- {
-  "line": "220.135.234.132:443#TW",
-  "ip": "220.135.234.132",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "220.137.129.104:443#TW",
-  "ip": "220.137.129.104",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 200,
-  "error": "ConnectionRefusedError: [Errno 111] Connection refused"
- },
- {
-  "line": "220.143.13.99:443#TW",
-  "ip": "220.143.13.99",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "220.143.25.198:443#TW",
-  "ip": "220.143.25.198",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "220.143.30.10:443#TW",
-  "ip": "220.143.30.10",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "220.143.4.199:443#TW",
-  "ip": "220.143.4.199",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "36.226.129.82:443#TW",
-  "ip": "36.226.129.82",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "36.227.204.106:8443#TW",
-  "ip": "36.227.204.106",
-  "port": 8443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8000,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "36.227.221.136:443#TW",
-  "ip": "36.227.221.136",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "36.227.236.151:443#TW",
-  "ip": "36.227.236.151",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "36.227.246.181:443#TW",
-  "ip": "36.227.246.181",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "36.229.150.15:443#TW",
-  "ip": "36.229.150.15",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8003,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "36.229.164.48:443#TW",
-  "ip": "36.229.164.48",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "36.229.183.179:443#TW",
-  "ip": "36.229.183.179",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "36.230.1.25:443#TW",
-  "ip": "36.230.1.25",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8003,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "36.230.30.243:443#TW",
-  "ip": "36.230.30.243",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "36.232.105.235:8443#TW",
-  "ip": "36.232.105.235",
-  "port": 8443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "36.232.6.112:443#TW",
-  "ip": "36.232.6.112",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "36.232.65.150:8443#TW",
-  "ip": "36.232.65.150",
-  "port": 8443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 198,
-  "error": "ConnectionRefusedError: [Errno 111] Connection refused"
- },
- {
-  "line": "36.232.7.31:8443#TW",
-  "ip": "36.232.7.31",
-  "port": 8443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8007,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "36.233.55.5:443#TW",
-  "ip": "36.233.55.5",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "36.235.137.139:443#TW",
-  "ip": "36.235.137.139",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8007,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "36.235.140.60:443#TW",
-  "ip": "36.235.140.60",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8006,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "36.235.159.154:443#TW",
-  "ip": "36.235.159.154",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "36.237.178.150:443#TW",
-  "ip": "36.237.178.150",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 198,
-  "error": "ConnectionRefusedError: [Errno 111] Connection refused"
- },
- {
-  "line": "36.237.184.180:443#TW",
-  "ip": "36.237.184.180",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8002,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "36.238.204.69:443#TW",
-  "ip": "36.238.204.69",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8001,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "59.115.149.57:443#TW",
-  "ip": "59.115.149.57",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "59.120.230.243:443#TW",
-  "ip": "59.120.230.243",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 898,
-  "tls_ms": 432,
-  "colo": "KHH"
- },
- {
-  "line": "59.127.191.39:443#TW",
-  "ip": "59.127.191.39",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 867,
-  "tls_ms": 409,
-  "colo": "TPE"
- },
- {
-  "line": "59.127.201.248:443#TW",
-  "ip": "59.127.201.248",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 894,
-  "tls_ms": 419,
-  "colo": "KHH"
- },
- {
-  "line": "59.127.42.219:443#TW",
-  "ip": "59.127.42.219",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "60.199.165.205:443#TW",
-  "ip": "60.199.165.205",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 421,
-  "total_ms": 883,
-  "tls_ms": 462,
-  "colo": ""
- },
- {
-  "line": "60.249.101.167:443#TW",
-  "ip": "60.249.101.167",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 192,
-  "error": "ConnectionRefusedError: [Errno 111] Connection refused"
- },
- {
-  "line": "60.249.113.78:443#TW",
-  "ip": "60.249.113.78",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 872,
-  "tls_ms": 424,
-  "colo": "TPE"
- },
- {
-  "line": "60.249.21.29:443#TW",
-  "ip": "60.249.21.29",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 200,
-  "total_ms": 793,
-  "tls_ms": 396,
-  "colo": ""
- },
- {
-  "line": "60.249.21.30:443#TW",
-  "ip": "60.249.21.30",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "60.250.125.21:443#TW",
-  "ip": "60.250.125.21",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 845,
-  "tls_ms": 402,
-  "colo": "TPE"
- },
- {
-  "line": "61.216.113.194:443#TW",
-  "ip": "61.216.113.194",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "61.216.113.196:443#TW",
-  "ip": "61.216.113.196",
-  "port": 443,
-  "remark": "TW",
-  "ok": true,
-  "code": 200,
-  "total_ms": 941,
-  "tls_ms": 412,
-  "colo": "KHH"
- },
- {
-  "line": "61.216.171.248:443#TW",
-  "ip": "61.216.171.248",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "61.216.171.249:443#TW",
-  "ip": "61.216.171.249",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8004,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "61.216.171.250:443#TW",
-  "ip": "61.216.171.250",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "61.220.126.178:443#TW",
-  "ip": "61.220.126.178",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 898,
-  "tls_ms": 410,
-  "colo": "TPE"
- },
- {
-  "line": "61.220.126.180:443#TW",
-  "ip": "61.220.126.180",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 403,
-  "total_ms": 883,
-  "tls_ms": 404,
-  "colo": "TPE"
- },
- {
-  "line": "61.223.64.155:443#TW",
-  "ip": "61.223.64.155",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "61.223.66.42:8443#TW",
-  "ip": "61.223.66.42",
-  "port": 8443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 197,
-  "error": "ConnectionRefusedError: [Errno 111] Connection refused"
- },
- {
-  "line": "61.223.68.200:443#TW",
-  "ip": "61.223.68.200",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8007,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "61.223.70.173:8443#TW",
-  "ip": "61.223.70.173",
-  "port": 8443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 192,
-  "error": "ConnectionRefusedError: [Errno 111] Connection refused"
- },
- {
-  "line": "61.223.86.175:443#TW",
-  "ip": "61.223.86.175",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "61.223.90.245:443#TW",
-  "ip": "61.223.90.245",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "61.224.1.155:443#TW",
-  "ip": "61.224.1.155",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8007,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "61.224.118.72:443#TW",
-  "ip": "61.224.118.72",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "61.224.2.233:443#TW",
-  "ip": "61.224.2.233",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "61.224.68.105:443#TW",
-  "ip": "61.224.68.105",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "61.224.73.121:443#TW",
-  "ip": "61.224.73.121",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "61.224.77.131:443#TW",
-  "ip": "61.224.77.131",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 404,
-  "total_ms": 788,
-  "tls_ms": 402,
-  "colo": ""
- },
- {
-  "line": "61.224.85.182:8443#TW",
-  "ip": "61.224.85.182",
-  "port": 8443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 186,
-  "error": "ConnectionRefusedError: [Errno 111] Connection refused"
- },
- {
-  "line": "61.224.89.152:443#TW",
-  "ip": "61.224.89.152",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8004,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "61.228.22.195:443#TW",
-  "ip": "61.228.22.195",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 449,
-  "error": "SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certific"
- },
- {
-  "line": "61.228.43.8:443#TW",
-  "ip": "61.228.43.8",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "61.228.46.144:443#TW",
-  "ip": "61.228.46.144",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8005,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "61.228.48.66:443#TW",
-  "ip": "61.228.48.66",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8005,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "61.228.60.207:443#TW",
-  "ip": "61.228.60.207",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8007,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "61.228.62.153:443#TW",
-  "ip": "61.228.62.153",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8005,
-  "error": "TimeoutError: timed out"
- },
- {
-  "line": "61.228.66.46:443#TW",
-  "ip": "61.228.66.46",
-  "port": 443,
-  "remark": "TW",
-  "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
  }
 ]
