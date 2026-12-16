@@ -6,7 +6,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 8013,
+  "total_ms": 8012,
   "error": "TimeoutError: timed out"
  },
  {
@@ -16,8 +16,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 1950,
-  "tls_ms": 460,
+  "total_ms": 887,
+  "tls_ms": 420,
   "colo": "HKG"
  },
  {
@@ -27,8 +27,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 886,
-  "tls_ms": 427,
+  "total_ms": 801,
+  "tls_ms": 386,
   "colo": "HKG"
  },
  {
@@ -38,7 +38,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 8013,
+  "total_ms": 8011,
   "error": "TimeoutError: timed out"
  },
  {
@@ -48,7 +48,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 8012,
+  "total_ms": 8007,
   "error": "TimeoutError: timed out"
  },
  {
@@ -58,7 +58,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 8013,
+  "total_ms": 8011,
   "error": "TimeoutError: timed out"
  },
  {
@@ -68,8 +68,8 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 201,
-  "error": "ConnectionRefusedError: [Errno 111] Connection refused"
+  "total_ms": 8012,
+  "error": "TimeoutError: timed out"
  },
  {
   "line": "119.237.157.34:443#HK",
@@ -78,7 +78,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 8010,
+  "total_ms": 8012,
   "error": "TimeoutError: timed out"
  },
  {
@@ -88,8 +88,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 914,
-  "tls_ms": 489,
+  "total_ms": 2385,
+  "tls_ms": 1364,
   "colo": "HKG"
  },
  {
@@ -99,8 +99,8 @@
   "remark": "HK",
   "ok": true,
   "code": 200,
-  "total_ms": 890,
-  "tls_ms": 418,
+  "total_ms": 881,
+  "tls_ms": 370,
   "colo": "HKG"
  },
  {
@@ -110,8 +110,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 863,
-  "tls_ms": 411,
+  "total_ms": 773,
+  "tls_ms": 368,
   "colo": "HKG"
  },
  {
@@ -121,8 +121,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 902,
-  "tls_ms": 429,
+  "total_ms": 775,
+  "tls_ms": 367,
   "colo": "HKG"
  },
  {
@@ -132,8 +132,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 864,
-  "tls_ms": 410,
+  "total_ms": 772,
+  "tls_ms": 366,
   "colo": "HKG"
  },
  {
@@ -143,8 +143,8 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 614,
-  "error": "SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local "
+  "total_ms": 8006,
+  "error": "TimeoutError: timed out"
  },
  {
   "line": "210.0.244.185:443#HK",
@@ -153,8 +153,8 @@
   "remark": "HK",
   "ok": false,
   "code": 400,
-  "total_ms": 806,
-  "tls_ms": 406,
+  "total_ms": 731,
+  "tls_ms": 362,
   "colo": ""
  },
  {
@@ -164,8 +164,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 874,
-  "tls_ms": 414,
+  "total_ms": 764,
+  "tls_ms": 364,
   "colo": "HKG"
  },
  {
@@ -175,8 +175,8 @@
   "remark": "HK",
   "ok": false,
   "code": 200,
-  "total_ms": 812,
-  "tls_ms": 412,
+  "total_ms": 716,
+  "tls_ms": 361,
   "colo": ""
  },
  {
@@ -186,7 +186,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 198,
+  "total_ms": 178,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -196,7 +196,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 446,
+  "total_ms": 400,
   "error": "SSLError: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)"
  },
  {
@@ -206,7 +206,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 198,
+  "total_ms": 176,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -216,8 +216,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 871,
-  "tls_ms": 408,
+  "total_ms": 768,
+  "tls_ms": 362,
   "colo": "HKG"
  },
  {
@@ -237,7 +237,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 8008,
+  "total_ms": 8003,
   "error": "TimeoutError: timed out"
  },
  {
@@ -247,7 +247,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 8006,
+  "total_ms": 8003,
   "error": "TimeoutError: timed out"
  },
  {
@@ -257,8 +257,8 @@
   "remark": "HK",
   "ok": true,
   "code": 200,
-  "total_ms": 949,
-  "tls_ms": 449,
+  "total_ms": 924,
+  "tls_ms": 401,
   "colo": "HKG"
  },
  {
@@ -268,8 +268,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 842,
-  "tls_ms": 420,
+  "total_ms": 737,
+  "tls_ms": 369,
   "colo": "HKG"
  },
  {
@@ -279,8 +279,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 883,
-  "tls_ms": 420,
+  "total_ms": 789,
+  "tls_ms": 376,
   "colo": "HKG"
  },
  {
@@ -290,7 +290,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 425,
+  "total_ms": 374,
   "error": "SSLError: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)"
  },
  {
@@ -300,8 +300,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 828,
-  "tls_ms": 412,
+  "total_ms": 730,
+  "tls_ms": 363,
   "colo": "HKG"
  },
  {
@@ -311,7 +311,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 8009,
+  "total_ms": 8008,
   "error": "TimeoutError: timed out"
  },
  {
@@ -321,8 +321,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 914,
-  "tls_ms": 432,
+  "total_ms": 785,
+  "tls_ms": 371,
   "colo": "HKG"
  },
  {
@@ -352,7 +352,7 @@
   "remark": "HK",
   "ok": false,
   "code": 0,
-  "total_ms": 8008,
+  "total_ms": 8007,
   "error": "TimeoutError: timed out"
  },
  {
@@ -361,9 +361,10 @@
   "port": 443,
   "remark": "HK",
   "ok": false,
-  "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
+  "code": 403,
+  "total_ms": 776,
+  "tls_ms": 370,
+  "colo": "HKG"
  },
  {
   "line": "61.93.28.81:443#HK",
@@ -372,8 +373,8 @@
   "remark": "HK",
   "ok": false,
   "code": 403,
-  "total_ms": 908,
-  "tls_ms": 433,
+  "total_ms": 789,
+  "tls_ms": 373,
   "colo": "HKG"
  },
  {
@@ -393,7 +394,7 @@
   "remark": "JP",
   "ok": false,
   "code": 0,
-  "total_ms": 318,
+  "total_ms": 270,
   "error": "SSLError: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)"
  },
  {
@@ -403,7 +404,7 @@
   "remark": "JP",
   "ok": false,
   "code": 0,
-  "total_ms": 185,
+  "total_ms": 164,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -433,8 +434,8 @@
   "remark": "JP",
   "ok": false,
   "code": 403,
-  "total_ms": 690,
-  "tls_ms": 322,
+  "total_ms": 601,
+  "tls_ms": 278,
   "colo": "NRT"
  },
  {
@@ -444,8 +445,8 @@
   "remark": "JP",
   "ok": true,
   "code": 200,
-  "total_ms": 759,
-  "tls_ms": 348,
+  "total_ms": 645,
+  "tls_ms": 301,
   "colo": "NRT"
  },
  {
@@ -465,8 +466,8 @@
   "remark": "JP",
   "ok": true,
   "code": 200,
-  "total_ms": 920,
-  "tls_ms": 365,
+  "total_ms": 838,
+  "tls_ms": 313,
   "colo": "KIX"
  },
  {
@@ -476,7 +477,7 @@
   "remark": "JP",
   "ok": false,
   "code": 0,
-  "total_ms": 8003,
+  "total_ms": 8008,
   "error": "TimeoutError: timed out"
  },
  {
@@ -486,8 +487,8 @@
   "remark": "JP",
   "ok": false,
   "code": 403,
-  "total_ms": 759,
-  "tls_ms": 357,
+  "total_ms": 663,
+  "tls_ms": 314,
   "colo": "NRT"
  },
  {
@@ -497,8 +498,8 @@
   "remark": "US",
   "ok": false,
   "code": 400,
-  "total_ms": 510,
-  "tls_ms": 287,
+  "total_ms": 436,
+  "tls_ms": 273,
   "colo": ""
  },
  {
@@ -508,8 +509,8 @@
   "remark": "US",
   "ok": true,
   "code": 200,
-  "total_ms": 343,
-  "tls_ms": 146,
+  "total_ms": 673,
+  "tls_ms": 184,
   "colo": "ATL"
  },
  {
@@ -519,8 +520,8 @@
   "remark": "US",
   "ok": false,
   "code": 403,
-  "total_ms": 392,
-  "tls_ms": 214,
+  "total_ms": 635,
+  "tls_ms": 170,
   "colo": "SJC"
  },
  {
@@ -530,8 +531,8 @@
   "remark": "US",
   "ok": false,
   "code": 403,
-  "total_ms": 414,
-  "tls_ms": 195,
+  "total_ms": 311,
+  "tls_ms": 134,
   "colo": "SEA"
  },
  {
@@ -561,8 +562,8 @@
   "remark": "US",
   "ok": false,
   "code": 403,
-  "total_ms": 428,
-  "tls_ms": 228,
+  "total_ms": 320,
+  "tls_ms": 173,
   "colo": "SEA"
  },
  {
@@ -602,7 +603,7 @@
   "remark": "US",
   "ok": false,
   "code": 0,
-  "total_ms": 60,
+  "total_ms": 45,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -612,8 +613,8 @@
   "remark": "US",
   "ok": true,
   "code": 200,
-  "total_ms": 282,
-  "tls_ms": 107,
+  "total_ms": 370,
+  "tls_ms": 161,
   "colo": "BOS"
  },
  {
@@ -623,8 +624,8 @@
   "remark": "US",
   "ok": false,
   "code": 403,
-  "total_ms": 63,
-  "tls_ms": 39,
+  "total_ms": 226,
+  "tls_ms": 133,
   "colo": "PIT"
  },
  {
@@ -634,8 +635,8 @@
   "remark": "US",
   "ok": false,
   "code": 403,
-  "total_ms": 67,
-  "tls_ms": 37,
+  "total_ms": 177,
+  "tls_ms": 92,
   "colo": "PIT"
  },
  {
@@ -645,8 +646,8 @@
   "remark": "US",
   "ok": false,
   "code": 403,
-  "total_ms": 70,
-  "tls_ms": 38,
+  "total_ms": 168,
+  "tls_ms": 89,
   "colo": "PIT"
  },
  {
@@ -666,8 +667,8 @@
   "remark": "US",
   "ok": true,
   "code": 200,
-  "total_ms": 519,
-  "tls_ms": 223,
+  "total_ms": 524,
+  "tls_ms": 254,
   "colo": "SJC"
  },
  {
@@ -677,8 +678,8 @@
   "remark": "US",
   "ok": false,
   "code": 403,
-  "total_ms": 379,
-  "tls_ms": 197,
+  "total_ms": 317,
+  "tls_ms": 166,
   "colo": "SEA"
  },
  {
@@ -708,7 +709,7 @@
   "remark": "US",
   "ok": false,
   "code": 0,
-  "total_ms": 8008,
+  "total_ms": 8007,
   "error": "TimeoutError: timed out"
  },
  {
@@ -718,8 +719,8 @@
   "remark": "US",
   "ok": true,
   "code": 200,
-  "total_ms": 375,
-  "tls_ms": 124,
+  "total_ms": 338,
+  "tls_ms": 121,
   "colo": "ORD"
  },
  {
@@ -739,8 +740,8 @@
   "remark": "US",
   "ok": false,
   "code": 200,
-  "total_ms": 440,
-  "tls_ms": 219,
+  "total_ms": 385,
+  "tls_ms": 192,
   "colo": ""
  },
  {
@@ -750,7 +751,7 @@
   "remark": "US",
   "ok": false,
   "code": 0,
-  "total_ms": 8008,
+  "total_ms": 8000,
   "error": "TimeoutError: timed out"
  },
  {
@@ -760,8 +761,8 @@
   "remark": "US",
   "ok": false,
   "code": 403,
-  "total_ms": 147,
-  "tls_ms": 80,
+  "total_ms": 215,
+  "tls_ms": 122,
   "colo": "IAD"
  },
  {
@@ -771,8 +772,8 @@
   "remark": "US",
   "ok": true,
   "code": 200,
-  "total_ms": 261,
-  "tls_ms": 135,
+  "total_ms": 354,
+  "tls_ms": 113,
   "colo": "ORD"
  },
  {
@@ -782,7 +783,7 @@
   "remark": "US",
   "ok": false,
   "code": 0,
-  "total_ms": 8008,
+  "total_ms": 8006,
   "error": "TimeoutError: timed out"
  },
  {
@@ -802,8 +803,8 @@
   "remark": "US",
   "ok": false,
   "code": 403,
-  "total_ms": 380,
-  "tls_ms": 208,
+  "total_ms": 317,
+  "tls_ms": 146,
   "colo": "SEA"
  },
  {
@@ -813,8 +814,8 @@
   "remark": "US",
   "ok": false,
   "code": 403,
-  "total_ms": 805,
-  "tls_ms": 560,
+  "total_ms": 2954,
+  "tls_ms": 178,
   "colo": "SJC"
  },
  {
@@ -824,8 +825,8 @@
   "remark": "US",
   "ok": true,
   "code": 200,
-  "total_ms": 253,
-  "tls_ms": 88,
+  "total_ms": 396,
+  "tls_ms": 150,
   "colo": "IAD"
  },
  {
@@ -845,7 +846,7 @@
   "remark": "US",
   "ok": false,
   "code": 0,
-  "total_ms": 8008,
+  "total_ms": 8001,
   "error": "TimeoutError: timed out"
  },
  {
@@ -855,7 +856,7 @@
   "remark": "US",
   "ok": false,
   "code": 0,
-  "total_ms": 8007,
+  "total_ms": 8004,
   "error": "TimeoutError: timed out"
  },
  {
@@ -875,7 +876,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 8008,
+  "total_ms": 8003,
   "error": "TimeoutError: timed out"
  },
  {
@@ -885,7 +886,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 186,
+  "total_ms": 167,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -895,7 +896,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 184,
+  "total_ms": 161,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -905,7 +906,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 191,
+  "total_ms": 163,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -915,7 +916,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 8007,
+  "total_ms": 8008,
   "error": "TimeoutError: timed out"
  },
  {
@@ -925,7 +926,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 185,
+  "total_ms": 164,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -935,7 +936,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 182,
+  "total_ms": 158,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -945,7 +946,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 191,
+  "total_ms": 159,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -955,7 +956,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 8008,
+  "total_ms": 8004,
   "error": "TimeoutError: timed out"
  },
  {
@@ -965,7 +966,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 187,
+  "total_ms": 164,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -975,7 +976,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 8008,
+  "total_ms": 8003,
   "error": "TimeoutError: timed out"
  },
  {
@@ -985,7 +986,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 184,
+  "total_ms": 163,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -995,7 +996,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 182,
+  "total_ms": 162,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1005,8 +1006,8 @@
   "remark": "KR",
   "ok": true,
   "code": 200,
-  "total_ms": 929,
-  "tls_ms": 399,
+  "total_ms": 794,
+  "tls_ms": 332,
   "colo": "ICN"
  },
  {
@@ -1016,7 +1017,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 191,
+  "total_ms": 166,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1026,7 +1027,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 8006,
+  "total_ms": 8008,
   "error": "TimeoutError: timed out"
  },
  {
@@ -1046,7 +1047,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 184,
+  "total_ms": 157,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1056,7 +1057,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 186,
+  "total_ms": 161,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1066,7 +1067,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 191,
+  "total_ms": 159,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1076,7 +1077,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 184,
+  "total_ms": 166,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1086,7 +1087,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 8003,
+  "total_ms": 8008,
   "error": "TimeoutError: timed out"
  },
  {
@@ -1096,7 +1097,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 182,
+  "total_ms": 160,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1106,7 +1107,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 183,
+  "total_ms": 162,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1116,7 +1117,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 8008,
+  "total_ms": 8005,
   "error": "TimeoutError: timed out"
  },
  {
@@ -1126,7 +1127,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 183,
+  "total_ms": 161,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1136,7 +1137,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 191,
+  "total_ms": 163,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1146,7 +1147,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 184,
+  "total_ms": 159,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1156,8 +1157,8 @@
   "remark": "KR",
   "ok": false,
   "code": 403,
-  "total_ms": 793,
-  "tls_ms": 373,
+  "total_ms": 711,
+  "tls_ms": 332,
   "colo": "ICN"
  },
  {
@@ -1167,7 +1168,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 183,
+  "total_ms": 158,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1177,7 +1178,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 8008,
+  "total_ms": 8007,
   "error": "TimeoutError: timed out"
  },
  {
@@ -1187,7 +1188,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 185,
+  "total_ms": 159,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1197,7 +1198,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 182,
+  "total_ms": 158,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1217,7 +1218,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 185,
+  "total_ms": 169,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1227,7 +1228,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 185,
+  "total_ms": 164,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1237,7 +1238,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 190,
+  "total_ms": 160,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1247,7 +1248,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 8008,
+  "total_ms": 8003,
   "error": "TimeoutError: timed out"
  },
  {
@@ -1267,8 +1268,8 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 8008,
-  "error": "TimeoutError: timed out"
+  "total_ms": 159,
+  "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
   "line": "61.83.252.29:443#KR",
@@ -1277,7 +1278,7 @@
   "remark": "KR",
   "ok": false,
   "code": 0,
-  "total_ms": 183,
+  "total_ms": 164,
   "error": "ConnectionRefusedError: [Errno 111] Connection refused"
  },
  {
@@ -1287,8 +1288,8 @@
   "remark": "KR",
   "ok": true,
   "code": 200,
-  "total_ms": 1821,
-  "tls_ms": 426,
+  "total_ms": 864,
+  "tls_ms": 368,
   "colo": "ICN"
  },
  {
@@ -1298,8 +1299,8 @@
   "remark": "PH",
   "ok": true,
   "code": 200,
-  "total_ms": 1182,
-  "tls_ms": 510,
+  "total_ms": 1065,
+  "tls_ms": 458,
   "colo": "MNL"
  },
  {
@@ -1309,7 +1310,7 @@
   "remark": "PH",
   "ok": false,
   "code": 0,
-  "total_ms": 8008,
+  "total_ms": 8004,
   "error": "TimeoutError: timed out"
  },
  {
@@ -1319,8 +1320,8 @@
   "remark": "SG",
   "ok": false,
   "code": 403,
-  "total_ms": 956,
-  "tls_ms": 456,
+  "total_ms": 874,
+  "tls_ms": 418,
   "colo": "SIN"
  },
  {
@@ -1330,8 +1331,8 @@
   "remark": "SG",
   "ok": true,
   "code": 200,
-  "total_ms": 1020,
-  "tls_ms": 490,
+  "total_ms": 953,
+  "tls_ms": 425,
   "colo": "SIN"
  }
 ]
