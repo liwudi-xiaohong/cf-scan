@@ -1,4 +1,4 @@
-# round 2026-12-17 afternoon CST strict six-country 129
+# round 2026-12-18 morning CST strict six-country 129
 1.65.136.225:443#HK
 113.28.254.2:443#HK
 116.48.104.136:443#HK
